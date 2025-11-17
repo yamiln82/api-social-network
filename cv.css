@@ -1,0 +1,18 @@
+/* Custom styles for the CV */
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+@media print {
+    body {
+        background: white !important;
+    }
+    .max-w-4xl {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+    .shadow-lg {
+        box-shadow: none;
+    }
+}
