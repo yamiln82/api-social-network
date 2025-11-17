@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional CV Template</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .cv-container {
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            padding: 40px;
+            min-height: 297mm;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #007bff;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        .company {
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .date {
+            color: #666;
+            font-style: italic;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        .skill-item {
+            background-color: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 4px;
+            border-left: 3px solid #007bff;
+        }
+
+        .education-item, .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-item h3, .education-item h3 {
+            margin-bottom: 5px;
+        }
+
+        .experience-item .location, .education-item .location {
+            color: #666;
+            font-style: italic;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+                max-width: none;
+                margin: 0;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+                min-height: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cv-container {
+                padding: 20px;
+            }
+
+            .name {
+                font-size: 2em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="name">[Your Full Name]</h1>
+            <div class="title">[Professional Title]</div>
+            <div class="contact-info">
+                <span>📧 [your.email@example.com]</span>
+                <span>📱 [+1 (555) 123-4567]</span>
+                <span>📍 [City, Country]</span>
+                <span>🔗 [LinkedIn Profile]</span>
+                <span>💼 [Portfolio/GitHub]</span>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p>Results-driven [Your Profession] with [X] years of experience in [Your Field]. Proven track record of [key achievement]. Skilled in [key skills]. Seeking to leverage expertise in [specific area] to contribute to [company type] growth and innovation.</p>
+        </section>
+
+        <!-- Work Experience -->
+        <section class="section">
+            <h2 class="section-title">Work Experience</h2>
+
+            <div class="experience-item">
+                <h3><span class="job-title">[Senior Position]</span> at <span class="company">[Company Name]</span></h3>
+                <div class="location">[City, Country] | <span class="date">[Month Year] - Present</span></div>
+                <ul>
+                    <li>Led a team of [X] professionals in [specific task], resulting in [quantifiable achievement]</li>
+                    <li>Implemented [technology/solution] that improved [metric] by [percentage/number]</li>
+                    <li>Collaborated with cross-functional teams to deliver [project], meeting all deadlines and budget constraints</li>
+                    <li>Mentored junior team members and conducted performance reviews</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3><span class="job-title">[Mid-level Position]</span> at <span class="company">[Previous Company]</span></h3>
+                <div class="location">[City, Country] | <span class="date">[Month Year] - [Month Year]</span></div>
+                <ul>
+                    <li>Developed and maintained [systems/applications] serving [number] users</li>
+                    <li>Optimized [process/system] reducing [cost/time] by [percentage]</li>
+                    <li>Conducted [analysis/research] leading to [business impact]</li>
+                    <li>Participated in agile development processes and code reviews</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3><span class="job-title">[Entry-level Position]</span> at <span class="company">[First Company]</span></h3>
+                <div class="location">[City, Country] | <span class="date">[Month Year] - [Month Year]</span></div>
+                <ul>
+                    <li>Assisted in [task/responsibility] contributing to [team/company goal]</li>
+                    <li>Gained proficiency in [technologies/tools] through hands-on experience</li>
+                    <li>Collaborated with senior developers on [project type] initiatives</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-item">
+                <h3><span class="job-title">[Degree Name]</span> in <span class="company">[Field of Study]</span></h3>
+                <div class="location">[University Name], [City, Country] | <span class="date">[Month Year] - [Month Year]</span></div>
+                <ul>
+                    <li>GPA: [X.X/4.0] | Relevant Coursework: [Course1, Course2, Course3]</li>
+                    <li>Thesis/Project: [Brief description of thesis or significant project]</li>
+                    <li>Awards/Honors: [Any academic achievements]</li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <h3><span class="job-title">[Secondary Education]</span></h3>
+                <div class="location">[School Name], [City, Country] | <span class="date">[Year]</span></div>
+                <ul>
+                    <li>Focus: [Science/Mathematics/Languages/etc.]</li>
+                    <li>Grade: [A/B/C or equivalent]</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item"><strong>Programming Languages:</strong> JavaScript, Python, Java, C++</div>
+                <div class="skill-item"><strong>Web Technologies:</strong> HTML5, CSS3, React, Node.js, Express</div>
+                <div class="skill-item"><strong>Databases:</strong> MongoDB, PostgreSQL, MySQL</div>
+                <div class="skill-item"><strong>Tools & Platforms:</strong> Git, Docker, AWS, Jenkins</div>
+                <div class="skill-item"><strong>Soft Skills:</strong> Leadership, Problem Solving, Communication</div>
+                <div class="skill-item"><strong>Languages:</strong> English (Native), Spanish (Fluent)</div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section">
+            <h2 class="section-title">Certifications</h2>
+            <ul>
+                <li><strong>[Certification Name]</strong> - [Issuing Organization] ([Year])</li>
+                <li><strong>AWS Certified Solutions Architect</strong> - Amazon Web Services ([Year])</li>
+                <li><strong>Certified Scrum Master</strong> - Scrum Alliance ([Year])</li>
+            </ul>
+        </section>
+
+        <!-- Projects (Optional) -->
+        <section class="section">
+            <h2 class="section-title">Key Projects</h2>
+            <div class="experience-item">
+                <h3><span class="job-title">[Project Name]</span></h3>
+                <div class="location">[Technologies Used] | <span class="date">[Year]</span></div>
+                <ul>
+                    <li>Developed [brief description of project and your role]</li>
+                    <li>Technologies: [List of technologies used]</li>
+                    <li>Impact: [Quantifiable results or achievements]</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
